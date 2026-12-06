@@ -1,0 +1,228 @@
+{
+ "products": [
+  {
+   "id": 15409936334903,
+   "title": "Members Only Mug",
+   "handle": "members-only-mug",
+   "published_at": "2026-11-30T08:52:35-05:00",
+   "created_at": "2026-10-19T11:40:00-04:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Deneen Pottery",
+   "product_type": "Mugs",
+   "variants": [
+    {
+     "id": 67637377990711,
+     "title": "Default Title",
+     "price": "38.00",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2026-10-19T11:40:00-04:00"
+    }
+   ]
+  },
+  {
+   "id": 15432768290871,
+   "title": "Triple Threat Chocolate Bark Bundle",
+   "handle": "triple-threat-chocolate-bark-bundle",
+   "published_at": "2026-11-18T15:54:37-05:00",
+   "created_at": "2026-11-12T14:51:04-05:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Death Wish Coffee",
+   "product_type": "Chocolate",
+   "variants": [
+    {
+     "id": 67752276492343,
+     "title": "Default Title",
+     "price": "40.00",
+     "compare_at_price": "45.00",
+     "available": true,
+     "created_at": "2026-11-12T14:51:04-05:00"
+    }
+   ]
+  },
+  {
+   "id": 15429425889335,
+   "title": "Valhalla Java Brewed for Battle Klean Kanteen Bundle",
+   "handle": "brewed-for-battle-klean-kanteen-bundle",
+   "published_at": "2026-11-17T09:50:53-05:00",
+   "created_at": "2026-11-09T17:10:00-05:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Death Wish Coffee",
+   "product_type": "Bundle",
+   "variants": [
+    {
+     "id": 67734103031863,
+     "title": "Default Title",
+     "price": "50.99",
+     "compare_at_price": "50.99",
+     "available": true,
+     "created_at": "2026-11-09T17:10:00-05:00"
+    }
+   ]
+  },
+  {
+   "id": 15420124135479,
+   "title": "Nightmare Before Caffeine Bundle",
+   "handle": "holiday-flavor-bundle",
+   "published_at": "2026-11-04T09:27:27-05:00",
+   "created_at": "2026-11-02T12:57:17-05:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Death Wish Coffee",
+   "product_type": "Bundle",
+   "variants": [
+    {
+     "id": 67703798726711,
+     "title": "Ground",
+     "price": "25.00",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2026-11-02T12:57:17-05:00"
+    }
+   ]
+  },
+  {
+   "id": 7347711770679,
+   "title": "Rough Cut Canvas Jacket",
+   "handle": "rough-cut-canvas-jacket",
+   "published_at": "2026-08-31T15:18:52-04:00",
+   "created_at": "2025-09-29T11:53:00-04:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Sportiqe",
+   "product_type": "Apparel",
+   "variants": [
+    {
+     "id": 41900193513527,
+     "title": "S",
+     "price": "60.00",
+     "compare_at_price": "100.00",
+     "available": true,
+     "created_at": "2025-09-29T11:53:00-04:00"
+    },
+    {
+     "id": 41900193546295,
+     "title": "M",
+     "price": "60.00",
+     "compare_at_price": "100.00",
+     "available": true,
+     "created_at": "2025-09-29T11:53:00-04:00"
+    },
+    {
+     "id": 41900193579063,
+     "title": "L",
+     "price": "60.00",
+     "compare_at_price": "100.00",
+     "available": true,
+     "created_at": "2025-09-29T11:53:00-04:00"
+    }
+   ]
+  },
+  {
+   "id": 7366892027959,
+   "title": "Mocha Cold Brew Latte",
+   "handle": "mocha-cold-brew-latte",
+   "published_at": "2025-11-27T07:55:32-05:00",
+   "created_at": "2025-10-31T13:11:14-04:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Death Wish Coffee",
+   "product_type": "Coffee",
+   "variants": [
+    {
+     "id": 41990810501175,
+     "title": "12 Pack",
+     "price": "39.99",
+     "compare_at_price": null,
+     "available": false,
+     "created_at": "2025-11-17T15:46:00-05:00"
+    },
+    {
+     "id": 41990810533943,
+     "title": "24 Pack",
+     "price": "79.99",
+     "compare_at_price": null,
+     "available": false,
+     "created_at": "2025-11-17T15:46:00-05:00"
+    },
+    {
+     "id": 41990810566711,
+     "title": "36 Pack",
+     "price": "119.99",
+     "compare_at_price": null,
+     "available": false,
+     "created_at": "2025-11-17T15:46:00-05:00"
+    }
+   ]
+  },
+  {
+   "id": 263612097,
+   "title": "Dark Roast Coffee",
+   "handle": "death-wish-coffee",
+   "published_at": "2021-02-12T12:42:39-05:00",
+   "created_at": "2014-03-12T13:27:30-04:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Death Wish Coffee Company",
+   "product_type": "Coffee",
+   "variants": [
+    {
+     "id": 2413985169421,
+     "title": "Ground / 1 lb",
+     "price": "19.99",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2017-12-19T09:11:06-05:00"
+    },
+    {
+     "id": 3436627623949,
+     "title": "Ground / 2 lbs",
+     "price": "39.98",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2018-01-26T08:48:25-05:00"
+    },
+    {
+     "id": 40258822012983,
+     "title": "Ground / 3 lbs",
+     "price": "59.97",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2023-09-22T12:05:32-04:00"
+    }
+   ]
+  },
+  {
+   "id": 171104582,
+   "title": "Valhalla Java Single-Serve Pods",
+   "handle": "valhalla-java-single-serve-pods",
+   "published_at": "2021-02-12T12:07:04-05:00",
+   "created_at": "2013-11-04T13:44:10-05:00",
+   "updated_at": "2026-12-06T11:07:07-05:00",
+   "vendor": "Death Wish Coffee Company",
+   "product_type": "Coffee",
+   "variants": [
+    {
+     "id": 392715452,
+     "title": "10 count",
+     "price": "14.99",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2013-11-04T13:44:11-05:00"
+    },
+    {
+     "id": 11388987329,
+     "title": "20 count",
+     "price": "29.98",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2016-01-18T15:37:21-05:00"
+    },
+    {
+     "id": 40480697165,
+     "title": "50 count",
+     "price": "59.99",
+     "compare_at_price": null,
+     "available": true,
+     "created_at": "2017-07-14T14:23:06-04:00"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500">
+  <!-- Example image for the ecom-skill tests: an illustration drawn for this repo, not a product photo. -->
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0" stop-color="#3b2430"/><stop offset="1" stop-color="#140c10"/>
+    </radialGradient>
+    <radialGradient id="lens" cx="0.42" cy="0.4" r="0.62">
+      <stop offset="0" stop-color="#fff4d6"/><stop offset="0.25" stop-color="#ffc26e"/><stop offset="0.55" stop-color="#f4704d"/><stop offset="0.8" stop-color="#cf4580"/><stop offset="1" stop-color="#5d2a6a"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a4242"/><stop offset="0.5" stop-color="#151212"/><stop offset="1" stop-color="#2c2626"/>
+    </linearGradient>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)"/>
+  <circle cx="600" cy="700" r="470" fill="#f4704d" opacity="0.22" filter="url(#b)"/>
+  <circle cx="600" cy="700" r="380" fill="url(#ring)"/>
+  <circle cx="600" cy="700" r="330" fill="#0c0909"/>
+  <circle cx="600" cy="700" r="300" fill="url(#lens)"/>
+  <circle cx="600" cy="700" r="300" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="600" cy="700" r="220" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  <circle cx="600" cy="700" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  <ellipse cx="500" cy="580" rx="70" ry="34" fill="#ffffff" opacity="0.35" transform="rotate(-35 500 580)"/>
+  <circle cx="735" cy="830" r="14" fill="#ffffff" opacity="0.25"/>
+</svg>

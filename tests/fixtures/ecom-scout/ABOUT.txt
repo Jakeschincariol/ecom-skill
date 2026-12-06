@@ -1,0 +1,11 @@
+Real public responses, fetched 2026-12-06 with the User-Agent ecom-skill/1.0, one request at a time,
+from a Shopify store that publishes them to everyone (its robots.txt allows /products.json and
+/sitemap.xml). Cut small for the tests:
+  products-page1.json     8 of the 145 products in /products.json?limit=250&page=1, in the store's
+                          order, with only id, title, handle, dates, vendor, type and up to 3 variants
+                          (id, title, price, compare_at_price, available, created_at). Descriptions
+                          and images removed.
+  robots.txt              the rule lines of the store's robots.txt (comment header removed)
+  sitemap.xml             the sitemap index, unchanged
+  sitemap_products_1.xml  the first 7 <url> entries of the product sitemap, image tags removed
+The store is used only as test data for the parser. It is not a target in the docs.

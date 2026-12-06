@@ -1,0 +1,19 @@
+{
+  "_note": "Example data: Lumora is the reel's invented viral store, not a real one.",
+  "store": "Lumora",
+  "url": "https://lumora.co",
+  "fetched": "2026-12-06",
+  "offers": [
+    "Buy 2, get 1 free"
+  ],
+  "announcement": "FREE SHIPPING TODAY ONLY - 50% OFF ENDS TONIGHT",
+  "hooks": [
+    "POV: your room at 6pm",
+    "TikTok made me buy it"
+  ],
+  "text_sample": [
+    "Turn any room into golden hour with the lamp that broke the internet",
+    "Over 212,000 happy customers can't be wrong",
+    "Our patented sunset lens projects a warm glow that helps you unwind and sleep better"
+  ]
+}

@@ -1,0 +1,7 @@
+home.html: a real public homepage of a Shopify store, fetched 2026-12-06 with the User-Agent
+ecom-skill/1.0 (robots.txt allows /). Cut from 750 KB to about 40 KB: styles, SVGs, images, comments,
+theme scripts and most attributes removed; external script tags kept as src only; Shopify's app
+loader kept as its URL list only; the web pixel list kept with names and three configurations; one
+customer quote removed. The visible text is otherwise unchanged. Used only as test data for the
+parser. It is not a target in the docs.
+challenge.html: a short page written for the tests in the shape of a bot-check interstitial.

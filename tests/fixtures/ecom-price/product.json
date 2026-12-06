@@ -1,0 +1,13 @@
+{
+  "_note": "Example data from the reel's invented story (Goldhour, Brightway Lighting Co.). Not a real store.",
+  "name": "Sunset Lamp",
+  "brand": "Goldhour",
+  "price": 49.0,
+  "compare_at": 89.0,
+  "cost": 6.80,
+  "ship_per_unit": 2.10,
+  "bundle": {"buy": 2, "get": 1},
+  "price_history": [{"price": 49.0, "from": "2026-11-20"}],
+  "copy": {},
+  "images": []
+}

@@ -1,0 +1,13 @@
+date,type,ref,amount,note
+2026-11-27,sample,Q-001,18.50,1 sample lamp incl. shipping (example data)
+2026-11-30,app,,29.00,domain and email for one year
+2026-12-01,ads,,120.00,TikTok ads week 1
+2026-12-01,sale,1001,49.00,1 lamp
+2026-12-01,cogs,1001,8.90,unit 6.80 + shipping 2.10
+2026-12-02,sale,1002,98.00,buy 2 get 1 free bundle
+2026-12-02,cogs,1002,26.70,3 x 8.90
+2026-12-03,sale,1003,49.00,1 lamp
+2026-12-03,cogs,1003,8.90,
+2026-12-04,refund,1003,49.00,arrived damaged
+2026-12-04,sale,1004,49.00,1 lamp
+2026-12-04,cogs,1004,8.90,

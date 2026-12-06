@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500">
+  <!-- Example image for the ecom-skill tests: an illustration drawn for this repo, not a product photo. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1e6d8"/><stop offset="0.68" stop-color="#e6d6c3"/><stop offset="0.68" stop-color="#dcc9b3"/><stop offset="1" stop-color="#d2bda5"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d0b0b"/><stop offset="0.35" stop-color="#2d2828"/><stop offset="0.55" stop-color="#3b3535"/><stop offset="1" stop-color="#0f0d0d"/>
+    </linearGradient>
+    <linearGradient id="metalv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3434"/><stop offset="0.45" stop-color="#1b1818"/><stop offset="1" stop-color="#0a0909"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fff3d1"/><stop offset="0.3" stop-color="#ffbf6b"/><stop offset="0.65" stop-color="#f26a4f"/><stop offset="1" stop-color="#9d3b78"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9a5a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff9a5a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)"/>
+  <ellipse cx="610" cy="1170" rx="330" ry="46" fill="#5a4535" opacity="0.35" filter="url(#sh)"/>
+  <ellipse cx="600" cy="1140" rx="230" ry="50" fill="#0b0909"/>
+  <ellipse cx="600" cy="1128" rx="230" ry="50" fill="url(#metal)"/>
+  <ellipse cx="600" cy="1118" rx="214" ry="42" fill="url(#metalv)"/>
+  <rect x="578" y="660" width="44" height="460" fill="url(#metal)"/>
+  <circle cx="600" cy="650" r="36" fill="url(#metalv)"/>
+  <circle cx="590" cy="640" r="10" fill="#4a4343"/>
+  <circle cx="455" cy="500" r="170" fill="url(#glow)"/>
+  <g transform="rotate(-28 600 610)">
+    <rect x="440" y="520" width="330" height="180" rx="34" fill="url(#metalv)"/>
+    <rect x="452" y="534" width="306" height="22" rx="11" fill="#4a4343" opacity="0.55"/>
+    <ellipse cx="440" cy="610" rx="34" ry="90" fill="#0a0808"/>
+    <ellipse cx="436" cy="610" rx="24" ry="72" fill="url(#lens)"/>
+    <ellipse cx="430" cy="585" rx="7" ry="20" fill="#fffaf0" opacity="0.8"/>
+  </g>
+</svg>

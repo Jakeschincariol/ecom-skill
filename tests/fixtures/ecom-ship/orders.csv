@@ -1,0 +1,8 @@
+order_id,date,email_hash,items,qty,total,status,supplier_ref,tracking,carrier,shipped_on,delivered_on
+1001,2026-11-12,,Sunset Lamp,1,49.00,delivered,SUP-1,YT1001,Example Post,2026-11-16,2026-11-26
+1002,2026-11-14,,Sunset Lamp bundle (3),3,98.00,shipped,SUP-2,YT1002,Example Post,2026-11-18,
+1003,2026-11-20,,Sunset Lamp,1,49.00,shipped,SUP-3,YT1003,Example Post,2026-11-25,
+1004,2026-11-29,,Sunset Lamp,1,49.00,paid,SUP-4,,,,
+1005,2026-12-04,,Sunset Lamp,1,49.00,paid,,,,,
+1006,2026-11-02,,Sunset Lamp,1,49.00,paid,SUP-0,,,,
+1007,2026-11-10,,Sunset Lamp,1,49.00,refunded,,,,,

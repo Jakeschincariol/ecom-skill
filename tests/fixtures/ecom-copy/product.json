@@ -1,0 +1,33 @@
+{
+  "_note": "Example data from the reel's invented story (Goldhour). Not a real store.",
+  "name": "Sunset Lamp",
+  "brand": "Goldhour",
+  "price": 49.0,
+  "compare_at": 89.0,
+  "cost": 6.8,
+  "ship_per_unit": 2.1,
+  "bundle": {"buy": 2, "get": 1, "price": 98.0, "label": "Buy 2, get 1 free"},
+  "certs": ["FCC"],
+  "copy": {
+    "announcement": "Buy 2, get 1 free",
+    "headline": "A warm sunset on your wall, any hour",
+    "subhead": "A small lamp that throws a round glow in orange, pink and purple.",
+    "bullets": [
+      "Throws a round sunset glow about 1 m wide on a wall 2 m away",
+      "Head tilts and turns, so you can aim it at a wall or the ceiling",
+      "USB-C powered: plug it into a phone charger or a laptop",
+      "Matte black metal body that fits on a shelf or a desk"
+    ],
+    "description": "Put it on a shelf, aim it at a bare wall and switch it on. You get a big round glow that fades from orange to pink to purple, like the last ten minutes of a sunset. Use it for photos, a calm corner, or a bedroom that feels warmer in winter. It runs on USB-C, so any phone charger works. The head turns all the way round and tilts up, so you can move the glow from the wall to the ceiling.",
+    "features": [
+      {"title": "Big, soft glow", "text": "A round wash of colour, not a harsh spot."},
+      {"title": "Aim it anywhere", "text": "The head turns and tilts."},
+      {"title": "Runs on USB-C", "text": "Any phone charger or laptop port."}
+    ],
+    "faq": [
+      {"q": "How long does shipping take?", "a": "Ships within 5 days. Then 7-12 days in transit."},
+      {"q": "Can I return it?", "a": "Yes. You have 30 days from delivery to start a return."}
+    ]
+  },
+  "images": []
+}

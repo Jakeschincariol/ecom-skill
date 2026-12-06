@@ -1,0 +1,22 @@
+{
+  "name": "ecom-skill",
+  "description": "11 Claude skills that find a viral store, reverse engineer it and launch your own version.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/Jakeschincariol/ecom-skill",
+  "repository": "https://github.com/Jakeschincariol/ecom-skill",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "ecommerce",
+    "dropshipping",
+    "posthog",
+    "storefront",
+    "product-research"
+  ],
+  "skills": "./"
+}

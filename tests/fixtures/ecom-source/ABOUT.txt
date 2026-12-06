@@ -1,0 +1,4 @@
+Example data for the tests (ecom-source does not parse web pages). config.json is a copy of
+ecom-books/config.example.json. ledger.csv puts $480 of spend into December 2026 (ads 300, app 39,
+shipping 141), so the $500 monthly cap leaves $20. The suppliers come from
+ecom-source/suppliers.example.json: invented, from the reel's story.

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ecom-skill",
+  "description": "The Ecom skill pack for Claude",
+  "owner": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "plugins": [
+    {
+      "name": "ecom-skill",
+      "description": "Eleven Claude skills for launching an online store: find what is going viral, break down how a store markets it, source the product, rebuild the store as your own brand, price it, write the page and the ads, then grow it with PostHog, answer customers, ship orders and keep the books.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Jakeschincariol/ecom-skill"
+    }
+  ]
+}

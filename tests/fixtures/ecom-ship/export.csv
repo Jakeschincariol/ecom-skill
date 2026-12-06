@@ -1,0 +1,6 @@
+Order,Created at,Customer Email,Lineitem name,Lineitem quantity,Total
+#1001,2026-11-12,ava@example.com,Sunset Lamp,1,$49.00
+#1002,2026-11-14,ben@example.com,Sunset Lamp bundle (3),3,$98.00
+#1003,2026-11-20,cleo@example.com,Sunset Lamp,1,$49.00
+#1004,2026-11-29,dev@example.com,Sunset Lamp,1,$49.00
+#1005,2026-12-04,eli@example.com,Sunset Lamp,1,$49.00

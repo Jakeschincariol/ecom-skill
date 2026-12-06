@@ -1,0 +1,8 @@
+{
+  "_note": "Example data: Lumora is the reel's invented viral store, not a real one.",
+  "store": "Lumora",
+  "url": "https://lumora.co",
+  "hooks": ["POV: your room at 6pm", "TikTok made me buy it", "my girlfriend's favorite gift"],
+  "ads": [{"platform": "tiktok", "hook": "this lamp turned my bedroom into a sunset", "format": "9-second UGC"}],
+  "text_sample": ["Turn any room into golden hour"]
+}
